@@ -1,0 +1,1 @@
+The purpose of this Unity Project is to create a virtual Ambisonics Simulation with Wwise to experience 3D-Audio with a pair of Stereo-Headphones
